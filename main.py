@@ -414,7 +414,7 @@ elif st.session_state.tela == "mesa":
                     "<div style='color:#e5e7eb;text-align:center;opacity:0.7;margin-top:40px;'>Nenhuma rolagem recente</div>",
                     unsafe_allow_html=True,
                 )
-           for b in mesa["baloes"]:
+            for b in mesa["baloes"]:
                 valores_str = ", ".join(str(v) for v in b["valores"])
                 html_balao = (
                     f'<div class="balao-roll">'

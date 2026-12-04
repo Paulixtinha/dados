@@ -9,5 +9,15 @@
     ],
     "soma": 11,
     "timestamp_iso": "2026-12-03T22:07:52.338819-03:00"
+  },
+  {
+    "usuario": "cy",
+    "tipo": "d2",
+    "quantidade": 1,
+    "valores": [
+      1
+    ],
+    "soma": 1,
+    "timestamp_iso": "2026-12-03T22:09:54.543587-03:00"
   }
 ]

@@ -1,0 +1,13 @@
+[
+  {
+    "usuario": "cy",
+    "tipo": "d8",
+    "quantidade": 2,
+    "valores": [
+      5,
+      6
+    ],
+    "soma": 11,
+    "timestamp_iso": "2026-12-03T22:07:52.338819-03:00"
+  }
+]

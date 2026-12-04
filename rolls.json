@@ -159,5 +159,15 @@
     ],
     "soma": 5,
     "timestamp_iso": "2026-12-03T22:30:15.141127-03:00"
+  },
+  {
+    "usuario": "cy",
+    "tipo": "d6",
+    "quantidade": 1,
+    "valores": [
+      4
+    ],
+    "soma": 4,
+    "timestamp_iso": "2026-12-03T22:34:18.372039-03:00"
   }
 ]

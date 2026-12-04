@@ -33,5 +33,15 @@
     ],
     "soma": 1394,
     "timestamp_iso": "2026-12-03T22:10:06.910395-03:00"
+  },
+  {
+    "usuario": "X45",
+    "tipo": "d6",
+    "quantidade": 1,
+    "valores": [
+      5
+    ],
+    "soma": 5,
+    "timestamp_iso": "2026-12-03T22:15:19.166129-03:00"
   }
 ]

@@ -51,7 +51,8 @@ def carregar_ovos_disponiveis():
 
 
 def aplicar_wallpaper():
-    if os.path.exists("assets/wallpaper.gif"):
+    if os.path.exists("assets/wallpaper.gif") or os.path.exists("assets/wallpaper.webp"):
+        b64 = img_para_b64("assets/wallpaper.webp")
         b64 = img_para_b64("assets/wallpaper.gif")
         bg_css = f'background: url("data:image/gif;base64,{b64}") no-repeat center center fixed; background-size: cover;'
     else:

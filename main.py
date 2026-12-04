@@ -223,16 +223,15 @@ def svg_dado(forma, valor, tipo):
     }
     cor_texto = "#111827" if forma == "square" else "#ffffff"
     tamanho_fonte = "20" if len(str(valor)) >= 3 else "26"
-    return f"""
-    <div class="dado-animado">
-        <svg width="90" height="90" viewBox="0 0 90 90">
-            {formas_svg.get(forma, formas_svg["square"])}
-            <text x="45" y="53" text-anchor="middle" fill="{cor_texto}" font-size="{tamanho_fonte}" font-weight="bold" font-family="sans-serif">{valor}</text>
-        </svg>
-        <span style="color:#fde68a; font-size:12px; font-weight:bold; text-shadow:0 1px 3px #000;">{tipo}</span>
-    </div>
-    """
-
+    return (
+        f'<div class="dado-animado">'
+        f'<svg width="90" height="90" viewBox="0 0 90 90">'
+        f'{formas_svg.get(forma, formas_svg["square"])}'
+        f'<text x="45" y="53" text-anchor="middle" fill="{cor_texto}" font-size="{tamanho_fonte}" font-weight="bold" font-family="sans-serif">{valor}</text>'
+        f'</svg>'
+        f'<span style="color:#fde68a; font-size:12px; font-weight:bold; text-shadow:0 1px 3px #000;">{tipo}</span>'
+        f'</div>'
+    )
 
 # --- INICIALIZAÇÃO DA SESSÃO DO USUÁRIO ---
 aplicar_wallpaper()
@@ -415,23 +414,21 @@ elif st.session_state.tela == "mesa":
                     "<div style='color:#e5e7eb;text-align:center;opacity:0.7;margin-top:40px;'>Nenhuma rolagem recente</div>",
                     unsafe_allow_html=True,
                 )
-            for b in mesa["baloes"]:
+           for b in mesa["baloes"]:
                 valores_str = ", ".join(str(v) for v in b["valores"])
-                st.markdown(
-                    f"""
-                    <div class="balao-roll">
-                        <div class="balao-header">
-                            <img src="{b['avatar']}" class="balao-avatar"/>
-                            <strong>{b['usuario']}</strong>
-                        </div>
-                        <div style="font-size:13px;">
-                            <b>Rolou:</b> {b['quantidade']}{b['tipo']}<br>
-                            <b>Dados:</b> [{valores_str}]<br>
-                            <b>Soma:</b> <span style="font-size:16px;color:#b45309;font-weight:bold;">{b['soma']}</span>
-                        </div>
-                    </div>
-                    """,
-                    unsafe_allow_html=True,
+                html_balao = (
+                    f'<div class="balao-roll">'
+                    f'<div class="balao-header">'
+                    f'<img src="{b["avatar"]}" class="balao-avatar"/>'
+                    f'<strong>{b["usuario"]}</strong>'
+                    f'</div>'
+                    f'<div style="font-size:13px;">'
+                    f'<b>Rolou:</b> {b["quantidade"]}{b["tipo"]}<br>'
+                    f'<b>Dados:</b> [{valores_str}]<br>'
+                    f'<b>Soma:</b> <span style="font-size:16px;color:#b45309;font-weight:bold;">{b["soma"]}</span>'
+                    f'</div>'
+                    f'</div>'
                 )
+                st.markdown(html_balao, unsafe_allow_html=True)
 
     render_mesa_tempo_real()

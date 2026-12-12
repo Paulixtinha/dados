@@ -8,5 +8,15 @@
     ],
     "soma": 2,
     "timestamp_iso": "2026-12-12T00:12:01.562405-03:00"
+  },
+  {
+    "usuario": "Lucifer",
+    "tipo": "d6",
+    "quantidade": 1,
+    "valores": [
+      4
+    ],
+    "soma": 4,
+    "timestamp_iso": "2026-12-12T00:12:15.453860-03:00"
   }
 ]

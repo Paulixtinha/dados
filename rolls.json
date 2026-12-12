@@ -48,5 +48,15 @@
     ],
     "soma": 845,
     "timestamp_iso": "2026-12-12T00:13:33.090532-03:00"
+  },
+  {
+    "usuario": "seu nome...",
+    "tipo": "d1000",
+    "quantidade": 1,
+    "valores": [
+      901
+    ],
+    "soma": 901,
+    "timestamp_iso": "2026-12-12T00:13:35.950816-03:00"
   }
 ]
